@@ -1,0 +1,18 @@
+{
+    "send_payment_for_task": {
+        "status": 200,
+        "body": {
+            "message": "Insufficient information was supplied. Please check and try again.",
+            "status": 100,
+            "data": []
+        }
+    },
+    "fare_estimate": {
+        "status": 200,
+        "body": {
+            "message": "Insufficient information was supplied. Please check and try again.",
+            "status": 100,
+            "data": []
+        }
+    }
+}

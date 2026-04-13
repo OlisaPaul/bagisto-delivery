@@ -1,0 +1,27 @@
+{
+    "name": "webkul/nigeria-delivery",
+    "description": "Nigerian Delivery Module for Bagisto",
+    "type": "bagisto-package",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Deepija",
+            "email": "admin@example.com"
+        }
+    ],
+    "require": {
+        "php": ">=8.2"
+    },
+    "autoload": {
+        "psr-4": {
+            "Webkul\\NigeriaDelivery\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Webkul\\NigeriaDelivery\\Providers\\NigeriaDeliveryServiceProvider"
+            ]
+        }
+    }
+}

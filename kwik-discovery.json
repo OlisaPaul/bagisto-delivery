@@ -1,0 +1,20 @@
+[
+    {
+        "url": "https:\/\/staging-api-test.kwik.delivery\/vendor_login",
+        "status": 200,
+        "body": {
+            "message": "Insufficient information was supplied. Please check and try again.",
+            "status": 100,
+            "data": []
+        }
+    },
+    {
+        "url": "https:\/\/api.kwik.delivery\/vendor_login",
+        "status": 200,
+        "body": {
+            "message": "Insufficient information was supplied. Please check and try again.",
+            "status": 100,
+            "data": []
+        }
+    }
+]

@@ -1,0 +1,92 @@
+{
+    "endpoint": "send_payment_for_task",
+    "status": 200,
+    "payload": {
+        "domain_name": "staging-client-panel.kwik.delivery",
+        "access_token": "f5a4279a6be46ee5915bcde914ddff0a",
+        "vendor_id": 3611,
+        "user_id": 1,
+        "form_id": 2,
+        "is_multiple_tasks": 0,
+        "timezone": 60,
+        "has_pickup": 1,
+        "has_delivery": 1,
+        "layout_type": 0,
+        "auto_assignment": 1,
+        "pickups": [
+            {
+                "address": "Broad St, Lagos Island, Lagos 102273, Lagos, Nigeria",
+                "latitude": 6.4524337,
+                "longitude": 3.3903842,
+                "name": "Donraph Hair Store",
+                "phone": "+2347067730668"
+            }
+        ],
+        "deliveries": [
+            {
+                "address": "Ikeja City Mall, Obafemi Awolowo Way, Ikeja, Lagos, Nigeria",
+                "latitude": 6.6018,
+                "longitude": 3.3515,
+                "name": "John Doe",
+                "phone": "+2348012345678"
+            }
+        ],
+        "payment_method": 32
+    },
+    "response": {
+        "message": "Successful",
+        "status": 200,
+        "data": {
+            "currency": {
+                "currency_id": 29,
+                "code": "NGN",
+                "name": "Nigerian Naira",
+                "symbol": "\u20a6",
+                "is_zero_decimal_currency": 0,
+                "minimum_amount": 10
+            },
+            "per_task_cost": "2836.12",
+            "pickups": [
+                {
+                    "address": "Broad St, Lagos Island, Lagos 102273, Lagos, Nigeria",
+                    "latitude": 6.4524337,
+                    "longitude": 3.3903842,
+                    "name": "Donraph Hair Store",
+                    "phone": "+2347067730668"
+                }
+            ],
+            "deliveries": [
+                {
+                    "address": "Ikeja City Mall, Obafemi Awolowo Way, Ikeja, Lagos, Nigeria",
+                    "latitude": 6.6018,
+                    "longitude": 3.3515,
+                    "name": "John Doe",
+                    "phone": "+2348012345678",
+                    "hadVairablePayment": 1,
+                    "time": null
+                }
+            ],
+            "insurance_amount": 0,
+            "total_no_of_tasks": 1,
+            "total_service_charge": 0,
+            "delivery_charge_by_buyer": 0,
+            "is_cod_job": 0,
+            "is_loader_required": 0,
+            "loaders_amount": 0,
+            "delivery_instruction": "",
+            "delivery_images": "",
+            "vehicle_id": 1,
+            "loaders_count": 0,
+            "sareaId": 3,
+            "backupDeliveries": [
+                {
+                    "address": "Ikeja City Mall, Obafemi Awolowo Way, Ikeja, Lagos, Nigeria",
+                    "latitude": 6.6018,
+                    "longitude": 3.3515,
+                    "name": "John Doe",
+                    "phone": "+2348012345678"
+                }
+            ]
+        }
+    }
+}

@@ -1,0 +1,8 @@
+
+In ParseErrorException.php line 44:
+                             
+  PHP Parse error: Syntax e  
+  rror, unexpected T_NS_SEP  
+  ARATOR on line 1           
+                             
+
